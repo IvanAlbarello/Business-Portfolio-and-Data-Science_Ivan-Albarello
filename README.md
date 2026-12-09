@@ -1,12 +1,19 @@
-# Business-Portfolio-and-Data-Science_Ivan-Albarello
-Com mais de 17 anos de experiência em transformação digital, marketing, comercial, de pricing e governança de dados em empresas nacionais e multinacionais. Conecto a estratégia de negócios à operação, guiando times multidisciplinares para otimizar fluxos, maximizar resultados e garantir excelência tática impulsionada pela cultura de Growth. Principais pilares de atuação: 
+Com mais de 20 anos liderando transformação digital, efetividade comercial (GTM), pricing, marketing e governança de dados em empresas nacionais e multinacionais. Conecto estratégia de negócios à execução operacional, dirigindo times multidisciplinares para escalar receita, proteger margens e acelerar a maturidade analítica e IA-First.
 
-Modelos de Operação, Liderança Estratégica e Agilidade (PMO): Atuo como parceiro consultivo nos níveis tático e operacional, coordenando a adoção de novos Ways of Working e liderando squads ágeis (Scrum). Garanto a execução tática de iniciativas de transformação, promovendo adaptação, experimentação contínua e o monitoramento preciso de métricas de progresso que geram valor contínuo.
+Principais Pilares de Liderança:
 
-Engenharia de Processos, Efetividade Comercial (GTM) e Pricing: Liderança na definição de estratégias e governança de preços (Price Waterfall, Realization, Captura de Valor). Operacionalizo o desenho da cadeia de valor, aplicando práticas de engenharia de processos para mapear, simplificar e implementar fluxos transversais rápidos e eficientes que combatem o price leakage e otimizam a força de vendas.
+• Governança & PMO: Direciono a evolução de modelos operacionais, gestão de portfólio e novos Ways of Working com squads ágeis (Scrum). Garanto alinhamento executivo, gestão da mudança e entrega contínua de valor orientada a KPIs.
 
-Conexão Estratégia-Operação e Gestão de Produtos de Dados: Estruturação de arquiteturas escaláveis ponta a ponta (Data Lakes, arquitetura Medallion, pipelines ETL/ELT) e modelos de qualidade de dados. Suporto o entendimento do design organizacional na ponta, transformando grandes volumes de informações em KPIs que conferem autonomia aos times.
+• Efetividade Comercial (GTM), Pricing & Processos: Lidero estratégias e governança de preços (Price Waterfall, Realization, Captura de Valor) para eliminar price leakage e maximizar margem. Reestruturo cadeias de valor e processos transversais para elevar a produtividade comercial.
 
-Habilitação Tecnológica, Estratégia IA-First e Business Intelligence: Direcionamento estratégico e domínio de ecossistemas líderes. Atuo na facilitação e integração prática de novas ferramentas digitais, fomentando a mentalidade IA-First e a agentização de rotinas e fluxos repensados. Lidero iniciativas de hiperautomação de processos (Python, SQL, R, VBA) e orquestração de CRMs globais, alinhando inovação tecnológica à eficiência organizacional.
+• CRM, Martech & Canais Digitais (AI-First): Governo o ecossistema Salesforce (Marketing, Sales, Service e Data Cloud) integrado a BI. Direciono jornadas omnichannel, automação de marketing, testes A/B, entregabilidade, conversão, CMS, SEO e Web Analytics com foco em ROI.
 
-Competências & Stack Tecnológico: Inteligência Artificial Generativa amp; Agentização | Estratégia IA-First | Efetividade Comercial amp; Pricing Strategy | Go-To-Market (GTM) | Modelos de Operação amp; Ways of Working | Engenharia de Processos | Cultura de Growth | Liderança de Equipes amp; PMO | Scrum | Gestão de Produtos de Dados amp; Governança | Business Intelligence | Advanced Analytics | Hiperautomação | Microsoft Power BI | Tableau | Qlik Sense | Alteryx | Microsoft Fabric | Databricks | AWS | Google Cloud | Python | SQL | Salesforce | SAP | Dynamics 365.
+• Produtos de Dados & Arquitetura Escalável: Lidero a estruturação de Data Lakes, arquitetura Medallion, pipelines ETL/ELT e governança de dados. Transformo dados complexos em produtos analíticos estratégicos que conferem autonomia e velocidade à tomada de decisão.
+
+• Estratégia IA-First & Habilitação Tecnológica: Conduzo a adoção corporativa de IA Generativa, agentes autônomos e hiperautomação, traduzindo inovação tecnológica em vantagem competitiva e eficiência operacional sustentável.
+
+
+Competências & Stack Tecnológico (AI-First, Vibe Coding & Engenharia):
+
+Arquitetura IA-First | AI Agents & Computer Use | ChatGPT/Codex | Cursor AI | Google Antigravity | MCP (Figma, Paper) | Python, SQL, R, VBA, SwiftUI | Git & CI/CD | AWS | Google Cloud | Vercel | Replit | Expo | VPS | QA (Playwright, Selenium) | Mobile (Xcode, Android Studio, TestFlight, App Store Connect, App Center) | IDEs (VS Code, Visual Studio, IntelliJ, Rider, PhpStorm, Eclipse)
+Dados, BI, CRM, ERP & Growth: Business Intelligence | Advanced Analytics | Power BI | Tableau | Qlik Sense | Alteryx | Microsoft Fabric | Databricks | Salesforce | SAP | Dynamics 365 | Pagamentos (Appmax, Apple Pay, Google Pay) | GA4 | Google Ads | Meta Ads | Semrush | Ahrefs | Screaming Frog | PageSpeed | Google Trends
